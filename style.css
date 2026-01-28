@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #07f3d4, #530a9b);
+  color: #010101;
+  overflow-x: hidden;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.25); /* subtle shadow for all text */
+}
+
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 6px;
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.45); /* STRONG name shadow */
+}
+
+.hero h2 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+  color: #232222;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.35);
+}
+
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  z-index: 10;
+}
+
+nav a {
+  margin: 0 15px;
+  padding: 8px 14px;
+  color: #3c3a3a;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.4);
+  transform: translateY(-3px);
+  color: #000;
+}
+
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  text-align: center;
+  padding-top: 140px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 6px;
+}
+
+.hero h2 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+  color: #c7c3c3;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 40px 0;
+  border: 3px solid rgba(255,255,255,0.8);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+  transition: all 0.4s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.08);
+}
+
+.role {
+  font-size: 14px;
+  color: #c7c3c3;
+}
+
+.tagline {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #c7c3c3;
+}
+
+/* BUTTON */
+.btn-primary {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 34px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ffd1dc, #e6e6fa);
+  color: #282727;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* SOCIAL LINKS */
+.social-links {
+  margin-top: 35px;
+}
+
+.social-links a {
+  font-size: 26px;
+  margin: 0 14px;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.social-links a:hover {
+  color: #ffd1dc;
+  transform: translateY(-6px);
+  text-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+  margin-top: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+
+/* CANVAS */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
